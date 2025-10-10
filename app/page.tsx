@@ -77,7 +77,7 @@ export default function Page() {
       {/* Contact */}
       <section id="contact" className="px-8 py-24 border-t border-zinc-800 text-center relative z-10">
         <h3 className="text-2xl font-semibold mb-6">Let’s Connect</h3>
-        <p className="text-zinc-400">Email me at <a href="mailto:you@example.com" className="underline">you@example.com</a></p>
+        <p className="text-zinc-400">Email me at <a href="mailto:you@example.com" className="underline">Sviathc@gmail.com</a></p>
       </section>
 
       {/* Footer */}
