@@ -69,7 +69,7 @@ export default function Page() {
       <section id="about" className="px-8 py-24 border-t border-zinc-800 text-center relative z-10">
         <h3 className="text-2xl font-semibold mb-6">About Me</h3>
         <p className="text-zinc-400 max-w-2xl mx-auto leading-relaxed">
-          I’m a frontend developer passionate about crafting minimal, functional, and bold designs.
+          I’m a Software Engineer passionate about crafting minimal, functional, and bold designs.
           My focus is clean code, performance, and interfaces that make a statement.
         </p>
       </section>
